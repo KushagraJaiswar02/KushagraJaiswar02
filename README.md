@@ -8,14 +8,6 @@ Currently strengthening my stack with **TypeScript** and **Next.js**, while cont
 
 ---
 
-## 🧠 Engineering Mindset
-- System design over surface-level features
-- Clear API contracts and backend structure
-- Databases as first-class citizens
-- Code that survives beyond demos and tutorials
-
----
-
 ## 🛠 Tech Stack
 
 ### Frontend
