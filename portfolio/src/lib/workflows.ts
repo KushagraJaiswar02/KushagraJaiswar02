@@ -1,6 +1,9 @@
 export type Workflow = {
   name: string;
   summary: string;
+  about: string;
+  highlights: string[];
+  stack: string[];
   steps: { title: string; detail: string }[];
   otherwise: string;
   repo: string;
@@ -14,6 +17,14 @@ export const workflows: Workflow[] = [
   {
     name: "CompShop",
     summary: "Computer shop storefront with checkout, inventory, payments and refunds.",
+    about:
+      "An online store for a computer shop, built for both sides of the counter: customers browse and check out, the shop manages inventory, orders and payments.",
+    highlights: [
+      "Checkout runs in MongoDB transactions, so the last unit cannot be sold twice",
+      "Razorpay payments with refunds",
+      "Stock is held for 15 minutes and released if payment never arrives",
+    ],
+    stack: ["React", "Vite", "Tailwind CSS", "Express", "MongoDB", "Razorpay"],
     steps: [
       { title: "Quote", detail: "The cart is priced on the server. Stock and price changes are caught before an order exists." },
       { title: "Create order", detail: "Inside a MongoDB transaction, an order is saved as awaiting payment." },
@@ -29,6 +40,14 @@ export const workflows: Workflow[] = [
   {
     name: "AgenticAI",
     summary: "A terminal assistant where the application, not the model, decides what may run.",
+    about:
+      "JARVIS, a Python terminal assistant for conversation, research and controlled desktop tasks. It works with Gemini, OpenRouter, Groq or a local Ollama model.",
+    highlights: [
+      "Falls back to another model provider when one fails",
+      "Bounded web research with Playwright, tracking evidence for each requirement",
+      "File tools stay inside allowed folders, and risky actions need your approval",
+    ],
+    stack: ["Python", "Playwright", "SQLite", "Ollama", "Gemini"],
     steps: [
       { title: "Model proposes", detail: "The language model asks for a tool call with arguments." },
       { title: "Scope check", detail: "Calls outside this request's authority, or repeats of a completed action, are refused." },
@@ -43,6 +62,14 @@ export const workflows: Workflow[] = [
   {
     name: "AscendPath",
     summary: "Career-growth platform with roadmaps, mentors and a community.",
+    about:
+      "A platform for people working out their career path: follow a roadmap, find a mentor, book sessions and talk to a community.",
+    highlights: [
+      "Roadmaps with progress and streak tracking",
+      "Mentor applications, sessions and reviews",
+      "JWT auth, role-based access and realtime updates over Socket.IO",
+    ],
+    stack: ["React", "TypeScript", "Express", "MongoDB", "Socket.IO", "Zod"],
     steps: [
       { title: "Enroll", detail: "A progress record is created for this user and roadmap." },
       { title: "Complete a step", detail: "The step is added to the completed list, once." },

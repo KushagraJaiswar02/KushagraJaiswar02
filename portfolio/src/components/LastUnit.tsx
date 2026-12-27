@@ -23,9 +23,9 @@ export function LastUnit() {
   const canRace = Object.values(bench.buyers).every((s) => s !== "holding" && s !== "paid");
 
   return (
-    <div className="border-2 border-fg bg-surface shadow-[6px_6px_0_var(--color-fg)]">
+    <div className="border-2 border-fg bg-surface shadow-[6px_6px_0_var(--color-line)]">
       <div className="flex items-center justify-between gap-3 border-b-2 border-fg px-4 py-2 font-mono text-xs">
-        <span>EXPERIMENT 01 · CompShop · the last GPU</span>
+        <span>TRY TO BREAK IT · the last GPU</span>
         <button type="button" className="underline" onClick={() => dispatch({ type: "reset", safe: bench.safe })}>
           reset
         </button>
@@ -74,7 +74,7 @@ export function LastUnit() {
           type="button"
           disabled={!canRace}
           onClick={() => dispatch({ type: "race", first: Math.random() < 0.5 ? "A" : "B" })}
-          className="w-full bg-accent px-4 py-3 font-display font-bold text-surface disabled:cursor-not-allowed disabled:opacity-35"
+          className="w-full bg-accent px-4 py-3 font-display font-bold text-bg disabled:cursor-not-allowed disabled:opacity-35"
         >
           Both buy at the same instant
         </button>

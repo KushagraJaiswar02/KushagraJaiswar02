@@ -15,7 +15,8 @@ npm run dev
 
 - `src/lib/site.ts`: name, intro and contact links
 - `src/lib/workflows.ts`: featured project flows
-- `src/lib/content.ts`: open source, more work, skills and achievements
+- `src/lib/content.ts`: open source, more work, hackathons and education
+- `src/components/Stack.tsx`: tech stack icons
 
 ## Deploy
 

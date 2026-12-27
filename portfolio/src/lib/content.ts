@@ -35,19 +35,9 @@ export const moreWork = [
   },
 ];
 
-export const skills = [
-  { group: "Languages", items: "TypeScript, JavaScript, Python, Java" },
-  { group: "Frontend", items: "React, Next.js, Tailwind CSS, HTML, CSS" },
-  { group: "Backend", items: "Node.js, Express, REST APIs, JWT, RBAC" },
-  { group: "Data", items: "MongoDB, MySQL, Redis" },
-  { group: "AI", items: "LLM integration, tool calling, Ollama, Playwright" },
-  { group: "Tools", items: "Git, GitHub, Postman, Vercel, Render" },
-];
-
-export const achievements = [
-  "Top 25 of about 800 teams, Tutedude National Hackathon",
-  "Rank 676 of 4,459, HackerRank Orchestrate (December 2026)",
-  "Open-source contributor, GirlScript Summer of Code",
+export const hackathons = [
+  { name: "Tutedude National Hackathon", result: "Top 25", of: "of about 800 teams", when: "" },
+  { name: "HackerRank Orchestrate", result: "#676", of: "of 4,459 participants", when: "December 2026" },
 ];
 
 export const education = {
