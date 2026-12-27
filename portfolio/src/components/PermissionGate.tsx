@@ -17,9 +17,9 @@ export function PermissionGate() {
   }
 
   return (
-    <div className="mt-10 border-2 border-fg bg-surface shadow-[6px_6px_0_var(--color-fg)]">
+    <div className="border-2 border-fg bg-surface shadow-[6px_6px_0_var(--color-line)]">
       <p className="border-b-2 border-fg px-4 py-2 font-mono text-xs">
-        EXPERIMENT 02 · AgenticAI · get a file deleted
+        TRY TO BREAK IT · get a file deleted
       </p>
       <div className="space-y-4 p-4">
         <p className="text-sm text-muted">You are the model. Pick a tool call and see what the application lets through.</p>
@@ -53,7 +53,7 @@ export function PermissionGate() {
                 className="w-56 border border-fg bg-bg px-3 py-2 text-sm"
               />
             </label>
-            <button type="submit" className="bg-accent px-4 py-2 font-mono text-sm text-surface">
+            <button type="submit" className="bg-accent px-4 py-2 font-mono text-sm text-bg">
               send
             </button>
           </form>

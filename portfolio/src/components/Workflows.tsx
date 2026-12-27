@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { sourceUrl, workflows } from "@/lib/workflows";
+import { sourceUrl, type Workflow } from "@/lib/workflows";
 
-function Flow({ flow, number }: { flow: (typeof workflows)[number]; number: number }) {
+export function Flow({ flow }: { flow: Workflow }) {
   const [active, setActive] = useState(0);
   const [playing, setPlaying] = useState(false);
   const last = flow.steps.length - 1;
@@ -18,15 +18,9 @@ function Flow({ flow, number }: { flow: (typeof workflows)[number]; number: numb
   }, [playing, active, last]);
 
   return (
-    <article className="border-2 border-fg bg-surface">
-      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-line p-4">
-        <div>
-          <h3 className="font-display text-xl font-bold">
-            <span className="mr-2 font-mono text-sm text-accent">0{number}</span>
-            {flow.name}
-          </h3>
-          <p className="mt-1 text-sm text-muted">{flow.summary}</p>
-        </div>
+    <div className="border border-line bg-surface">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line p-4">
+        <h4 className="font-display text-xl">How {flow.name} works</h4>
         <button
           type="button"
           aria-label={`Play ${flow.name} workflow`}
@@ -70,16 +64,6 @@ function Flow({ flow, number }: { flow: (typeof workflows)[number]; number: numb
           {flow.live && <a className="underline" href={flow.live}>live site</a>}
         </p>
       </div>
-    </article>
-  );
-}
-
-export function Workflows() {
-  return (
-    <div className="space-y-6">
-      {workflows.map((flow, i) => (
-        <Flow key={flow.name} flow={flow} number={i + 1} />
-      ))}
     </div>
   );
 }
