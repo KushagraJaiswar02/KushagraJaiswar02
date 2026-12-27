@@ -1,5 +1,6 @@
+import { LastUnit } from "@/components/LastUnit";
 import { Section } from "@/components/Section";
-import { Trace } from "@/components/Trace";
+
 import { site } from "@/lib/site";
 
 const placeholders = [
@@ -12,17 +13,19 @@ const placeholders = [
 export default function Home() {
   return (
     <main id="top" className="mx-auto w-full max-w-5xl flex-1 px-5">
-      <div className="grid gap-12 py-16 md:grid-cols-2 md:items-center md:py-24">
+      <div className="grid gap-12 py-12 lg:grid-cols-2 lg:items-center lg:py-16">
         <div>
-          <p className="mb-3 font-mono text-sm text-accent">{site.role}</p>
-          <h1 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">{site.name}</h1>
-          <p className="mt-5 max-w-md leading-relaxed text-muted">{site.intro}</p>
+          <p className="mb-4 font-mono text-sm text-accent">{site.name} · {site.role}</p>
+          <h1 className="font-display text-5xl font-bold leading-none tracking-tight sm:text-6xl">
+            Don&apos;t just read my projects. <span className="text-accent">Try to break them.</span>
+          </h1>
+          <p className="mt-6 max-w-md leading-relaxed text-muted">{site.intro}</p>
           <div className="mt-8 flex flex-wrap gap-3 font-mono text-sm">
-            <a href="#work" className="rounded bg-accent px-4 py-2 text-bg">View work</a>
-            <a href={site.github} className="rounded border border-line px-4 py-2 hover:border-accent">GitHub</a>
+            <a href="#work" className="bg-fg px-4 py-2 text-bg">View work</a>
+            <a href={site.github} className="border border-fg px-4 py-2 hover:bg-surface">GitHub</a>
           </div>
         </div>
-        <Trace />
+        <LastUnit />
       </div>
 
       {placeholders.map((section) => (

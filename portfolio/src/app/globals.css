@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-bg: #0e0f0c;
-  --color-surface: #161713;
-  --color-line: #2a2c25;
-  --color-fg: #ecebe4;
-  --color-muted: #9b9d90;
-  --color-accent: #ffb224;
-  --color-ok: #8fce7b;
+  --color-bg: #f2eee3;
+  --color-surface: #fbf9f3;
+  --color-line: #cfc8b5;
+  --color-fg: #1b1a17;
+  --color-muted: #5f5b50;
+  --color-accent: #b8321a;
+  --color-ok: #2f6b2a;
   --font-sans: var(--font-inter);
   --font-display: var(--font-space-grotesk);
   --font-mono: var(--font-jetbrains-mono);
 }
 
 html {
-  color-scheme: dark;
+  color-scheme: light;
   scroll-behavior: smooth;
 }
 
@@ -27,6 +27,10 @@ html {
 body {
   background: var(--color-bg);
   color: var(--color-fg);
+  background-image:
+    linear-gradient(rgb(27 26 23 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(27 26 23 / 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
 :focus-visible {
