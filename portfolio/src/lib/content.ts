@@ -35,9 +35,43 @@ export const moreWork = [
   },
 ];
 
-export const hackathons = [
-  { name: "Tutedude National Hackathon", result: "Top 25", of: "of about 800 teams", when: "" },
-  { name: "HackerRank Orchestrate", result: "#676", of: "of 4,459 participants", when: "December 2026" },
+export const hackathons: {
+  event: string;
+  result?: string;
+  project?: string;
+  about?: string;
+  points?: string[];
+  stack?: string[];
+  repo?: string;
+}[] = [
+  {
+    event: "Tutedude National Hackathon",
+    result: "Top 25 of about 800 teams",
+    project: "GullyBazaar",
+    about: "A marketplace that connects local street vendors with suppliers of fresh and packed goods. Built with our team, bitBros.",
+    points: [
+      "Separate vendor and supplier flows, from product listing to order status",
+      "Cart, Razorpay payment and reviews",
+    ],
+    stack: ["Node.js", "Express", "EJS", "MongoDB", "Razorpay", "Cloudinary"],
+    repo: "https://github.com/yash-pouranik/gullybaza-bitbros",
+  },
+  {
+    event: "Odoo Hackathon",
+    project: "GearGuard",
+    about: "A maintenance management system for tracking equipment, maintenance teams and repair requests. A team project.",
+    points: [
+      "Dashboards for employees, technicians and managers",
+      "I worked on role-based access and the equipment logic",
+    ],
+    stack: ["React", "Express", "MySQL", "JWT"],
+    repo: "https://github.com/KushagraJaiswar02/GearGuard",
+  },
+  {
+    event: "HackerRank Orchestrate",
+    result: "Top 15% of 4,000+ participants",
+    about: "December 2026.",
+  },
 ];
 
 export const education = {

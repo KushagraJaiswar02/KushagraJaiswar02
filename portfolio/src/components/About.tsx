@@ -1,4 +1,4 @@
-import { education, hackathons } from "@/lib/content";
+import { education } from "@/lib/content";
 import { site } from "@/lib/site";
 import { Reveal } from "./Reveal";
 
@@ -26,19 +26,6 @@ export function About() {
         </Reveal>
       </div>
 
-      <Reveal>
-        <h3 className="mb-4 font-display text-3xl">Hackathons</h3>
-        <ul className="grid gap-4 sm:grid-cols-2">
-          {hackathons.map((h) => (
-            <li key={h.name} className="border border-line bg-surface p-6 transition hover:-translate-y-1 hover:border-accent">
-              <p className="font-display text-6xl text-accent">{h.result}</p>
-              <p className="font-mono text-xs text-muted">{h.of}</p>
-              <p className="mt-4 font-semibold">{h.name}</p>
-              {h.when && <p className="font-mono text-xs text-muted">{h.when}</p>}
-            </li>
-          ))}
-        </ul>
-      </Reveal>
     </div>
   );
 }
