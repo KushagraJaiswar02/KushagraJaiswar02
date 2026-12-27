@@ -1,5 +1,6 @@
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
+import { Hackathons } from "@/components/Hackathons";
 import { Hero } from "@/components/Hero";
 import { Projects } from "@/components/Projects";
 import { Section } from "@/components/Section";
@@ -19,7 +20,10 @@ export default function Home() {
       <Section id="work" number="03" title="Projects">
         <Projects />
       </Section>
-      <Section id="contact" number="04" title="Get in touch">
+      <Section id="hackathons" number="04" title="Hackathons">
+        <Hackathons />
+      </Section>
+      <Section id="contact" number="05" title="Get in touch">
         <Contact />
       </Section>
     </main>

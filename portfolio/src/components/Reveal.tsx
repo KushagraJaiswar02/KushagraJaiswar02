@@ -9,6 +9,7 @@ export function Reveal({ children, className = "" }: { children: React.ReactNode
   useEffect(() => {
     const el = ref.current;
     if (!el || el.getBoundingClientRect().top < window.innerHeight) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     el.classList.add("hidden-below");
     const observer = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
