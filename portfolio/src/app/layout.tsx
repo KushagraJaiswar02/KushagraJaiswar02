@@ -18,6 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: `${site.name} | ${site.role}`,
   description: site.intro,
+  openGraph: { title: `${site.name} | ${site.role}`, description: site.intro, type: "website" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -27,6 +28,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
     >
       <body className="flex min-h-screen flex-col font-sans">
+        <a href="#top" className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-20 focus:bg-fg focus:px-3 focus:py-2 focus:text-bg">
+          Skip to content
+        </a>
         <Navbar />
         {children}
         <Footer />

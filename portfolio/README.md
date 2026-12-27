@@ -1,6 +1,6 @@
 # Portfolio: Kushagra Jaiswar
 
-Next.js, TypeScript and Tailwind CSS.
+Next.js, TypeScript and Tailwind CSS. Static site, no backend.
 
 ## Run
 
@@ -9,10 +9,14 @@ npm install
 npm run dev
 ```
 
-## Phases
+`npm test`, `npm run lint` and `npm run build` check the project.
 
-1. Design tokens, layout and static hero (done)
-2. Content sections
-3. Project case studies
-4. Interactive hero trace
-5. Mobile polish, SEO and deploy
+## Edit content
+
+- `src/lib/site.ts`: name, intro and contact links
+- `src/lib/workflows.ts`: featured project flows
+- `src/lib/content.ts`: open source, more work, skills and achievements
+
+## Deploy
+
+On Vercel, import the repository and set **Root Directory** to `portfolio`.
