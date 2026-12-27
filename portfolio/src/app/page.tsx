@@ -1,10 +1,10 @@
 import { LastUnit } from "@/components/LastUnit";
 import { Section } from "@/components/Section";
+import { Workflows } from "@/components/Workflows";
 
 import { site } from "@/lib/site";
 
 const placeholders = [
-  { id: "work", title: "Featured work", items: ["CompShop", "AgenticAI", "AscendPath"] },
   { id: "open-source", title: "Open source", items: ["urBackend TypeScript SDK"] },
   { id: "more", title: "More work", items: ["Reference Heaven", "FloatChat"] },
   { id: "about", title: "About", items: ["Skills, achievements and education"] },
@@ -27,6 +27,10 @@ export default function Home() {
         </div>
         <LastUnit />
       </div>
+
+      <Section id="work" title="How my projects work">
+        <Workflows />
+      </Section>
 
       {placeholders.map((section) => (
         <Section key={section.id} id={section.id} title={section.title}>
