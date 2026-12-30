@@ -1,114 +1,30 @@
-- 👋 Hi, I’m @KushagraJaiswar02
+# Hey, I'm Kushagra 👋
 
-**MERN Full-Stack Developer**  
-Focused on building real-world, scalable web applications with clean architecture and strong backend foundations.
+I'm a B.Tech CSE student and backend-focused full-stack developer interested in building practical applications and understanding the systems behind them.
 
-I enjoy turning ideas into structured systems — thinking in terms of data models, APIs, and long-term maintainability rather than just UI features.  
-Currently strengthening my stack with **TypeScript** and **Next.js**, while continuing to build production-grade projects.
+My primary stack is **JavaScript, React, Node.js, Express, and MongoDB**. I enjoy working on backend architecture, API design, authentication, database modeling, and integrating different services to build complete applications.
 
----
+Currently exploring **TypeScript, Python, FastAPI, and AI-powered applications**, while strengthening my understanding of backend engineering, system design, and DSA.
 
-## 🛠 Tech Stack
+### Tech Stack
 
-### Frontend
-- HTML5, CSS3
-- JavaScript (ES6+)
-- **TypeScript**
-- React.js
-- **Next.js**
-- Tailwind CSS
-- Bootstrap
-- EJS
+- **Languages:** JavaScript, Java, Python, C/C++
+- **Frontend:** React.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** MongoDB, PostgreSQL
+- **Tools:** Git, GitHub, Postman, Docker
+- **Exploring:** TypeScript, Next.js, FastAPI, RAG, Agentic AI
 
-### Backend
-- Node.js
-- Express.js
-- RESTful APIs
-- MVC Architecture
-- Authentication & Authorization (JWT)
-- Middleware, validation, and error handling
+### What I'm Working On
 
-### Databases
-- MongoDB
-- **MongoDB Atlas** (production usage)
-- Mongoose
-- **PostgreSQL**
-- Schema design, indexing, and query optimization basics
+- Building full-stack applications with a stronger focus on backend architecture.
+- Exploring Retrieval-Augmented Generation (RAG) and AI-powered applications.
+- Learning Python and FastAPI to broaden my backend development capabilities.
+- Improving problem-solving skills through DSA.
 
-### BaaS / Infrastructure
-- **Supabase** (Auth, PostgreSQL, Storage)
+### Current Focus
 
-### Tools & Workflow
-- Git & GitHub
-- Postman
-- VS Code
-- npm
-- Cloudinary
-- Environment-based configuration
-- Basic deployment workflows
+**Backend Engineering | System Design | Full-Stack Development | DSA**
 
----
+Always building, experimenting, and learning something new.
 
-## 🚀 Projects
-
-### **HostHive**
-*Airbnb-inspired full-stack web application*
-
-- Property listings, bookings, and user authentication
-- REST API–driven backend with modular architecture
-- MongoDB Atlas used for scalable, cloud-hosted data storage
-- Focus on clean backend structure and data relationships
-
----
-
-### **Reference Heaven**
-*Reference management platform for creatives*
-
-- Built using **Next.js + TypeScript**
-- **PostgreSQL-backed** data model via **Supabase**
-- Authentication and storage handled through Supabase
-- Designed with future personalization and smart search in mind
-
----
-
-### **Gully Bazaar**
-*Local food ingredients e-commerce platform*
-
-- Amazon/Flipkart-inspired shopping workflows
-- Product listings, cart system, and order flow
-- Backend designed around real-world e-commerce logic
-- MongoDB Atlas used for managing dynamic product data
-
----
-
-### **EduPlatform**
-*Offline-first educational platform for rural children*
-
-- Designed for low-connectivity environments
-- Emphasis on accessibility, performance, and usability
-- Learning-centric architecture over feature-heavy UI
-
----
-
-### **GearGuard**
-*Maintenance Management System*
-
-- Asset tracking and maintenance workflows
-- Backend-heavy system focused on operational data integrity
-- Built with scalability and real business use-cases in mind
-
----
-
-## 📚 Currently Learning
-- TypeScript (deeper type modeling and patterns)
-- Next.js (SSR, routing, client/server boundaries)
-- Better backend architecture and system design
-- Strengthening database and API-level thinking
-
----
-
-## 📌 Direction Going Forward
-- TypeScript-first development
-- Larger, system-driven applications
-- Moving from “working code” to “well-engineered systems”
-- Continuous refinement of backend and data design skills
